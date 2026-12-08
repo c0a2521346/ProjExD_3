@@ -153,6 +153,10 @@ class Score:
     爆弾：1点
     """
     def __init__(self):
+        """
+        スコア表示用の文字列Surfaceを生成する
+        フォント，文字色（青），スコアの初期値（0），表示位置（画面左下）を設定する
+        """
         self.fonto = pg.font.Font(None, 50)
         self.color = (0, 0, 255)  # 青
         self.value = 0  # スコアの初期値
